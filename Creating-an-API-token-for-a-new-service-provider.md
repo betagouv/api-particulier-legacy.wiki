@@ -24,6 +24,6 @@ Here is how to do it.
 
 ## Send the vault to the service provider technical contact
 
-- send an email following [this template]() to the technical contact you find on the signup application form
-- send an SMS with the vault password to the technical contact phone number
-- *note that most of the time, the provided phone number is not a mobile number, send the SMS anyway and let the contact reply to the email with a mobile phone number*
+- send an email following [this template](https://docs.google.com/document/d/1n5PNpU1e8GppXKVkfEIjnwYkWGlEBRNHr__Vs1my01Q/edit#heading=h.9d3j3h7g0lgw) to the technical contact you find on the signup application form
+- send an SMS with the vault password to the technical contact phone number following [this template](https://docs.google.com/document/d/1n5PNpU1e8GppXKVkfEIjnwYkWGlEBRNHr__Vs1my01Q/edit#heading=h.9d3j3h7g0lgw)
+- *note that sometimes, the provided phone number is not a mobile number, send the SMS anyway and let the contact reply to the email with a mobile phone number*
