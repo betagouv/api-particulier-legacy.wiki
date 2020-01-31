@@ -1,7 +1,7 @@
 ## Context
 
 IPs are whitelisted by Kong on all the environments, and a list of all the service providers' IPs is used in production.
-See [the corresponding ADR] to learn more.
+
 When granting the access to a new service provider, or when their IPs change, you must update the production environment.
 
 ## Manually update Kong configuration
